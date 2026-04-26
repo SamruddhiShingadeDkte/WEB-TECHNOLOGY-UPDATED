@@ -1,0 +1,58 @@
+1.What is Node.js?
+    it is a run time environment that enables to run the java script code outside the browser or on the server side . 
+    it is built on the chromes v8 java engine .
+
+2.What is npm?
+    it is means node package manager . 
+    it is a tool used to install the packages or libraries from the node js ecosystem
+    npm init : used to intialize the npm . once we performed this command package.json file is added 
+    and whenever we install the express then package-lock.json file got added .
+
+3.What is package.json?
+    it is the file created whenever we perform npm init  command .
+    it is a configuration file .
+    it includes all the info related to project in short . like which depedencies are used , when it was created by whom 
+
+4.What is package-lock.json?
+    it is the file created whenever we install express.
+    it is a configuration file .
+    it includes all the info related to project in deep . like which depedencies are used , when it was created by whom .
+
+5.What is Express.js?
+    it is minimal and flexible web framework for node .js .
+    it will allows or offers the middlewares , routes and http requests.
+
+6.What is middleware?
+    these are the functions that will handles the req and res.
+
+7.What is routing?
+    this is nothing but the it will decides that what the server should do when the user visites that particular url.
+
+8.Difference between req and res?
+    req: request send by the client . 
+    res : response given by the server .
+
+9.How to create a simple Express server?
+    const express = require('express')
+    const app = express();
+    app.get('/hello',(req,res)=>{
+        res.json({
+            message : "hello",
+            data : " hi "
+        })
+    })
+
+10 . difference between res.send() and res.json()
+    res.send() : send data of any type to the client.
+    res.json() : send only json object to the client .
+
+11.diff betweeen dev - dependencies and depedencies ?
+    dev - dependencies : depedencies that are required to only create or build or develope  your project but not be needed to run that project .
+    depedencies : these are must be needed to run your project .
+
+12.What are modules in Node.js?
+    it is a piece of a code that we can reuse in other files instead of rewriting it .
+    3 types of modules as : 
+        1. core modules : the code that is actually present in the node js .
+        2. local modules : the code that is we are writing .
+        3. Third-Party Modules : modules from npm . like express .

@@ -1,0 +1,29 @@
+•	What is Web Technology?
+here web technology means we are creating the websites which includes both frontend and backend
+and mostly used to make the web pages dynamic and interactive
+
+•	Real-time examples of Web Technology
+amazon,flip kart,gaana.com,blink it 
+
+•	What is JavaScript?
+JavaScript is a object oriented language and it is used to make the pages interactive it is a dynamic language
+
+•	Which file extension is used for JavaScript?
+.js
+
+•	Why do we use Node.js?
+to run the javascript code out of the browser
+
+DOM :- document object model 
+it is bridge between java script and html 
+it is programming interface between the javascript and html
+to make the web interactive because java script alone can not make the changes in the web pages 
+whenever the web pages load then that html pages are first converted into the object that object is nothing but the DOM . therefore by using DOM we can add or delete or make any kind of changes in the web pages 
+
+HOISTING :
+    Hoisting in JavaScript is when variable and function declarations are moved to the top of their scope during code execution, so you can use them before actually writing them in the code. Only declarations are moved, not the values.
+
+higher order function means they will take the another function as an argument .
+
+SHORT CIRCUIT EVALUATION :
+    short circuit evaluation means js stops checking the rest logic as soon as it will get the result is known . example : in the && operator if suppose 1st condition is false then it will returns false and does not checks  the 2nd condition
